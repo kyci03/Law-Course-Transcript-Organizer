@@ -1,6 +1,4 @@
 # Law-Course-Transcript-Organizer-skill
-# Law-Course-Transcript-Organizer
-
 > 一个面向法学课程 / 学术讲座的 AI Skill：把口语化的录音转录稿整理成**极度详尽、知识点零遗漏**的结构化 Markdown 笔记。
 > >
 > 核心目标不是"概括"，而是"还原"——保留每一个知识点、每一段学理论证、每一个案例、每一条法条引用、每一处课堂总结。
